@@ -1,0 +1,6 @@
+{
+    "base_url": "https://example.com/login",
+    "valid_user": "testuser@example.com",
+    "valid_password": "SecurePass123!",
+    "timeout": 10
+}
